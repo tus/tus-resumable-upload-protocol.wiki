@@ -1,5 +1,5 @@
 tus is an open HTTP based protocol attempting to standardize and simplify 
-resumable uploads. Currently there are currently several client and server 
+resumable uploads. Currently there are several client and server 
 implementations(http://www.tus.io/implementations.html). 
 We are close to finalizing the 1.0 version of the protocol(https://github.com/tus/tus-resumable-upload-protocol/pull/57)
 that includes Upload-Expiration, Checksum, Stream, Retries, Termination, 
