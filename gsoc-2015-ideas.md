@@ -2,7 +2,7 @@ tus is an open HTTP based protocol attempting to standardize and simplify
 resumable uploads. Currently there are several client and server 
 implementations (http://www.tus.io/implementations.html). 
 We are close to finalizing the 1.0 version of the protocol (https://github.com/tus/tus-resumable-upload-protocol/pull/57) which includes Upload-Expiration, Checksum, Stream, Retries, Termination, 
-Concatenation and Metadata extensions. All these features have been requested and implemented by the community, consisting of people working at Google, Vimeo, Transloadit, and an author of HTTP/1.1.
+Concatenation and Metadata extensions. All these features have been requested and implemented by the community, consisting of people working at Google, Vimeo, Transloadit, and authors of HTTP/1.1 and ØMQ.
 
 As we're launching the open source protocol, we're also updating the the official client/server implementations to the 1.0 specification. 
 The goal is to encourage developers and organizations to adopt tus as a standard
