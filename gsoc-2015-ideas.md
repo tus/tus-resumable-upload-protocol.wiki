@@ -25,4 +25,4 @@ Compliance:
 As we have more server implementations, it is nice to have a tool that validates
 and certifies servers.
 
-As mentors we are able to provide thorough guidance if a student chooses to implement tus 1.0 in the Go, JavaScript, or Python language. If he/she chooses a different language, we would provide more highlevel guidance.
+As mentors we are able to provide thorough guidance if a student chooses to implement one of these tus 1.0 libraries in the Go, JavaScript, or Python language. If he/she chooses a different language, we would provide more highlevel guidance.
