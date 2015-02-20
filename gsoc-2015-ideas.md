@@ -18,9 +18,11 @@ Client implementations:
 
 Server implementations:
 * Most commonly used backend languages: Python, Java, Node.js
-* More power to you if you want to build an Nginx tus module or write  a concurrent server implementation in erlang.
+* More power to you if you want to build an Nginx tus module or write  a concurrent server implementation in Erlang.
 
 Compliance:
 * tus 1.0 Server compliance tool (language of your choice)  
 As we have more server implementations, it is nice to have a tool that validates
 and certifies servers.
+
+As mentors we are able to provide thorough guidance if a student chooses to implement tus 1.0 in the Go, JavaScript, or Python language. If he/she chooses a different language, we would provide more highlevel guidance.
